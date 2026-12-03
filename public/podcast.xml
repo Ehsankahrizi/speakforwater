@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Wed, 02 Dec 2026 11:50:40 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 15:49:52 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 284: Simulation-based implementation of the developed system dynamics model for sustainable urban water supply systems</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep284.mp3" length="17284745" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep284</guid>
+      <pubDate>Thu, 03 Dec 2026 15:49:52 +0000</pubDate>
+      <itunes:episode>284</itunes:episode>
+      <itunes:duration>720.123356</itunes:duration>
+      <description>SpeakForWater Episode 284: Simulation-based implementation of the developed system dynamics model for sustainable urban water supply systems. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://www.nature.com/articles/s41598-026-77745-6_reference.pdf</description>
+    </item>
     <item>
       <title>Ep 283: Longitudinal deterioration and rainfall-associated variation in the water quality of the Gosthani River, a small regulated river on the east coast of India: 13 monthly campaigns at ten stations</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep283.mp3" length="31730041" type="audio/mpeg"/>
