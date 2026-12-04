@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Thu, 03 Dec 2026 15:49:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 21:34:00 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 285: Global-scale meteorological-to-groundwater drought propagation and the drivers and patterns of multi-year groundwater drought</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep285.mp3" length="30636033" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep285</guid>
+      <pubDate>Fri, 04 Dec 2026 21:34:00 +0000</pubDate>
+      <itunes:episode>285</itunes:episode>
+      <itunes:duration>1276.427029</itunes:duration>
+      <description>SpeakForWater Episode 285: Global-scale meteorological-to-groundwater drought propagation and the drivers and patterns of multi-year groundwater drought. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://esd.copernicus.org/articles/17/1609/2026/esd-17-1609-2026.pdf</description>
+    </item>
     <item>
       <title>Ep 284: Simulation-based implementation of the developed system dynamics model for sustainable urban water supply systems</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep284.mp3" length="17284745" type="audio/mpeg"/>
