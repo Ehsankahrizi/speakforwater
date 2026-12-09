@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Tue, 08 Dec 2026 02:59:26 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 00:04:38 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 287: Integrating Social Empowerment and Membrane Technology for Clean Water Access in a Rural Indonesian Community Case Study in Nganti Village, Bojonegoro</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep287.mp3" length="24377303" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep287</guid>
+      <pubDate>Wed, 09 Dec 2026 00:04:38 +0000</pubDate>
+      <itunes:episode>287</itunes:episode>
+      <itunes:duration>1015.666939</itunes:duration>
+      <description>SpeakForWater Episode 287: Integrating Social Empowerment and Membrane Technology for Clean Water Access in a Rural Indonesian Community Case Study in Nganti Village, Bojonegoro. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://ejournal.unib.ac.id/agrisep/article/download/40868/17593</description>
+    </item>
     <item>
       <title>Ep 286: Farm ponds as a climate adaptation strategy: An assessment of agricultural resilience in drought prone Latur district, Maharashtra</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep286.mp3" length="28800983" type="audio/mpeg"/>
