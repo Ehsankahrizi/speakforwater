@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Thu, 10 Dec 2026 04:05:29 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 06:37:13 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 289: Valley-bottom wetland agricultural conversion and recovery shape greenhouse gas dynamics and soil organic carbon stocks in an African tropical highland system</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep289.mp3" length="29121349" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep289</guid>
+      <pubDate>Fri, 11 Dec 2026 06:37:13 +0000</pubDate>
+      <itunes:episode>289</itunes:episode>
+      <itunes:duration>1213.315193</itunes:duration>
+      <description>SpeakForWater Episode 289: Valley-bottom wetland agricultural conversion and recovery shape greenhouse gas dynamics and soil organic carbon stocks in an African tropical highland system. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3028/egusphere-2026-3028.pdf</description>
+    </item>
     <item>
       <title>Ep 288: Assessing climate change impacts on coastal dynamics along the Pakistan coastline using remote sensing and machine learning</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep288.mp3" length="12045417" type="audio/mpeg"/>
