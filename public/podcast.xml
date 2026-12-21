@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Fri, 18 Dec 2026 18:09:08 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 21:38:21 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 293: Quaternary adsorption of cadmium(II)/chromium(III)/copper(II)/lead(II) ions from simulated and real wastewater by residual fennel seeds (Foeniculum vulgare) as a removal tool</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep293.mp3" length="28225453" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep293</guid>
+      <pubDate>Mon, 21 Dec 2026 21:38:21 +0000</pubDate>
+      <itunes:episode>293</itunes:episode>
+      <itunes:duration>1176.000726</itunes:duration>
+      <description>SpeakForWater Episode 293: Quaternary adsorption of cadmium(II)/chromium(III)/copper(II)/lead(II) ions from simulated and real wastewater by residual fennel seeds (Foeniculum vulgare) as a removal tool. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://www.jeeng.net/pdf-235955-149672?filename=Quaternary-adsorption-of-.pdf</description>
+    </item>
     <item>
       <title>Ep 292: Heavy Metal Contamination in Manchhar Lake: Implications for Vegetable Safety, Agricultural Production, and Farming Livelihoods in Sindh, Pakistan</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep292.mp3" length="14475432" type="audio/mpeg"/>
