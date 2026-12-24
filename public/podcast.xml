@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Wed, 23 Dec 2026 19:37:58 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 19:37:17 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 296: Anthropogenic marine litter at the Maracá-Jipioca Ecological Station, Brazilian Amazon coast</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep296.mp3" length="15299856" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep296</guid>
+      <pubDate>Thu, 24 Dec 2026 19:37:17 +0000</pubDate>
+      <itunes:episode>296</itunes:episode>
+      <itunes:duration>637.437098</itunes:duration>
+      <description>SpeakForWater Episode 296: Anthropogenic marine litter at the Maracá-Jipioca Ecological Station, Brazilian Amazon coast. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/download/3176/1439</description>
+    </item>
     <item>
       <title>Ep 295: “They Are Not Here for the Camera”: Community-level strategies for building climate‑resilient health systems in response to floods in Uganda</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep295.mp3" length="21940392" type="audio/mpeg"/>
