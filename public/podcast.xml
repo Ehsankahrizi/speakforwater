@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Thu, 24 Dec 2026 19:37:17 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 19:23:46 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 297: Enhanced defluoridation using aluminium-modified freshwater mussel shell biosorbent</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep297.mp3" length="31793989" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep297</guid>
+      <pubDate>Fri, 25 Dec 2026 19:23:46 +0000</pubDate>
+      <itunes:episode>297</itunes:episode>
+      <itunes:duration>1324.678095</itunes:duration>
+      <description>SpeakForWater Episode 297: Enhanced defluoridation using aluminium-modified freshwater mussel shell biosorbent. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://www.researchsquare.com/article/rs-11222640/latest.pdf</description>
+    </item>
     <item>
       <title>Ep 296: Anthropogenic marine litter at the Maracá-Jipioca Ecological Station, Brazilian Amazon coast</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep296.mp3" length="15299856" type="audio/mpeg"/>
