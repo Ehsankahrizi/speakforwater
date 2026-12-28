@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Fri, 25 Dec 2026 19:23:46 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 23:22:39 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 298: Public health and ecological risk associated with microplastic contamination in a tropical freshwater river</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep298.mp3" length="31834113" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep298</guid>
+      <pubDate>Mon, 28 Dec 2026 23:22:39 +0000</pubDate>
+      <itunes:episode>298</itunes:episode>
+      <itunes:duration>1326.349932</itunes:duration>
+      <description>SpeakForWater Episode 298: Public health and ecological risk associated with microplastic contamination in a tropical freshwater river. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D9F93656A34D95D245C24A8B0BE165B2/S2755094X26100777a.pdf/div-class-title-public-health-and-ecological-risk-associated-with-microplastic-contamination-in-a-tropical-freshwater-river-div.pdf</description>
+    </item>
     <item>
       <title>Ep 297: Enhanced defluoridation using aluminium-modified freshwater mussel shell biosorbent</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep297.mp3" length="31793989" type="audio/mpeg"/>
