@@ -20,8 +20,19 @@
   <itunes:new-feed-url>https://ehsankahrizi.github.io/speakforwater/podcast.xml</itunes:new-feed-url>
   <atom:link href="https://ehsankahrizi.github.io/speakforwater/podcast.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <lastBuildDate>Thu, 31 Dec 2026 20:37:37 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 20:49:13 +0000</lastBuildDate>
 
+    <item>
+      <title>Ep 302: E. coli contamination in drinking water filtration plants in Lahore, Pakistan</title>
+      <enclosure url="https://media.speakforwater.com/episodes/ep302.mp3" length="13844105" type="audio/mpeg"/>
+      <guid isPermaLink="false">speakforwater-ep302</guid>
+      <pubDate>Fri, 01 Jan 2027 20:49:13 +0000</pubDate>
+      <itunes:episode>302</itunes:episode>
+      <itunes:duration>576.763356</itunes:duration>
+      <description>SpeakForWater Episode 302: E. coli contamination in drinking water filtration plants in Lahore, Pakistan. A podcast conversation between Anna and Ehsan discussing the latest water resources research.
+
+Original paper: https://journals.plos.org/water/article/file?id=10.1371/journal.pwat.0000610&amp;type=printable</description>
+    </item>
     <item>
       <title>Ep 301: Enhancing Irrigation Performance and Rice Productivity through Perforated Pipe-Based Alternate Wetting and Drying under Farmer Field Conditions</title>
       <enclosure url="https://media.speakforwater.com/episodes/ep301.mp3" length="35988209" type="audio/mpeg"/>
